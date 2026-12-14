@@ -1,0 +1,10 @@
+{
+  "name": "shop-easy-database",
+  "version": "1.0.0",
+  "description": "Shop Easy MongoDB models and connection",
+  "private": true,
+  "dependencies": {
+    "mongoose": "^5.5.11",
+    "mongoose-slug-generator": "^1.0.4"
+  }
+}

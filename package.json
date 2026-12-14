@@ -1,0 +1,41 @@
+{
+  "name": "shop-easy",
+  "version": "1.0.0",
+  "description": "Shop Easy",
+  "main": "backend/index.js",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:*",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "postinstall": "npm-run-all --parallel install:*",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "install:database": "cd database && npm install",
+    "seed:db": "npm --prefix backend run seed:db --",
+    "download:catalog-images": "npm --prefix backend run download:catalog-images",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shivakumar-eng26/shop_easy.git"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongoose",
+    "react",
+    "redux",
+    "redux-thunk",
+    "webpack"
+  ],
+  "author": "Mohamed Samara (https://github.com/mohamedsamara)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/shivakumar-eng26/shop_easy/issues"
+  },
+  "homepage": "https://github.com/shivakumar-eng26/shop_easy#readme",
+  "devDependencies": {
+    "cross-env": "^5.2.1",
+    "npm-run-all": "^4.1.5"
+  }
+}
