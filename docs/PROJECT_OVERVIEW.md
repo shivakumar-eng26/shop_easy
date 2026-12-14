@@ -4,6 +4,13 @@ Shop Easy is a responsive grocery storefront built with React, an Express API,
 and MongoDB. The web app can also be installed as a Progressive Web App (PWA);
 the repository does not contain a separate native Android application.
 
+## Demo and architecture
+
+The [README](../README.md#shop-easy-demo) includes screenshots of the home
+screen and category listing, plus the system architecture diagram.
+
+![Shop Easy application architecture](shop-easy-architecture.svg)
+
 ## Project layout
 
 - `frontend/` contains the React/Redux storefront, responsive layouts, and PWA assets.

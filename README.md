@@ -26,11 +26,21 @@ An ecommerce store built with MERN stack, and utilizes third party API's. This e
 For a fuller summary of the storefront, setup, and current integration status,
 see [Project Overview](docs/PROJECT_OVERVIEW.md).
 
-## Demo
+## Shop Easy demo
 
-This application is deployed on Vercel Please check it out :smile: [here](https://mern-store-gold.vercel.app).
+Screenshots below show the Shop Easy storefront running locally. The first is
+the responsive home screen; the second shows a product category.
 
-See admin dashboard [demo](https://mernstore-bucket.s3.us-east-2.amazonaws.com/admin.mp4)
+| Home screen | Category products |
+| --- | --- |
+| ![Shop Easy home screen](docs/shop-easy-home-mobile.png) | ![Shop Easy category products](docs/shop-easy-category-mobile.png) |
+
+### Architecture
+
+![Shop Easy application architecture](docs/shop-easy-architecture.svg)
+
+The React/Redux frontend communicates with the Express API. The backend uses
+the shared Mongoose models and connection from `database/` to access MongoDB.
 
 ## Docker Guide
 
