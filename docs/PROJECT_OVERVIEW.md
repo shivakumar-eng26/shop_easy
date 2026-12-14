@@ -6,8 +6,9 @@ the repository does not contain a separate native Android application.
 
 ## Demo and architecture
 
-The [README](../README.md#shop-easy-demo) includes screenshots of the home
-screen and category listing, plus the system architecture diagram.
+The [README](../README.md#shop-easy-demo) includes screenshots of Home,
+Categories, Cart, Account, and a product category, plus the system architecture
+diagram. Personal profile values are omitted from the Account screenshot.
 
 ![Shop Easy application architecture](shop-easy-architecture.svg)
 

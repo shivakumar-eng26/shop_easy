@@ -28,12 +28,16 @@ see [Project Overview](docs/PROJECT_OVERVIEW.md).
 
 ## Shop Easy demo
 
-Screenshots below show the Shop Easy storefront running locally. The first is
-the responsive home screen; the second shows a product category.
+Screenshots below show five views of the Shop Easy storefront running locally:
+Home, Categories, Cart, Account, and a product category.
 
-| Home screen | Category products |
+| Home screen | Categories |
 | --- | --- |
-| ![Shop Easy home screen](docs/shop-easy-home-mobile.png) | ![Shop Easy category products](docs/shop-easy-category-mobile.png) |
+| ![Shop Easy home screen](docs/shop-easy-home-mobile.png) | ![Shop Easy categories](docs/shop-easy-shop-mobile.png) |
+| Cart | Account |
+| ![Shop Easy cart](docs/shop-easy-cart-mobile.png) | ![Shop Easy account](docs/shop-easy-account-mobile.png) |
+| Category products | |
+| ![Shop Easy category products](docs/shop-easy-category-mobile.png) | |
 
 ### Architecture
 
